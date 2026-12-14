@@ -4,6 +4,9 @@ Track and improve your credit health (CIBIL 300–900 scale) with a personalised
 
 **Stack:** FastAPI · SQLAlchemy (SQLite) · JWT auth · React 18 · Vite · Recharts · Gemini API
 
+[![Demo Video](https://img.shields.io/badge/Demo_Video-Google_Drive-FF5722?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1A_5hlWGVm2f2iPAaXJgmmhmWI282nzYn)
+[![Project Documentation](https://img.shields.io/badge/Project_Document-Google_Drive-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/drive/folders/1A_5hlWGVm2f2iPAaXJgmmhmWI282nzYn)
+
 ## Run it
 
 ### 1. Backend (needs Python 3.10+)
